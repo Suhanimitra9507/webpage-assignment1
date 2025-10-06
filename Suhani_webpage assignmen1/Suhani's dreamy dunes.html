@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suhani’s Book Loft 🏡</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fff0f5;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(90deg, #ff7eb9, #ff758c);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1516979187457-637abb4f9353?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=60') no-repeat center center/cover;
+            height: 250px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2em;
+            font-weight: bold;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+        }
+
+        /* Genres */
+        .genres {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .genre {
+            background: #ffb6c1;
+            padding: 15px 25px;
+            border-radius: 20px;
+            font-weight: bold;
+            color: white;
+        }
+
+        /* Books Section */
+        .books {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .book {
+            background: #f5f7fa;
+            border-radius: 15px;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .book img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .book h3 {
+            color: #ff4d6d;
+            margin: 10px 0 5px;
+        }
+
+        .book p {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .book button {
+            background: #ff7eb9;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .book button:hover {
+            background: #ff7eb9;
+        }
+
+        /* Footer */
+        footer {
+            background: #ff7eb9;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 30px;
+        }
+
+        @media(max-width:600px){
+            header h1 {
+                font-size: 2em;
+            }
+
+            .genres {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1> Suhani’s Book Loft 🏡</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Categories</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="hero">
+        Discover Your Next Favourite Book!
+    </div>
+
+    <!-- Genres -->
+    <div class="genres">
+        <div class="genre">Fiction</div>
+        <div class="genre">Science</div>
+        <div class="genre">Biography</div>
+        <div class="genre">Fantasy</div>
+        <div class="genre">History</div>
+        <div class="genre">Mystery</div>
+        <div class="genre">Romance</div>
+        <div class="genre">Self-Help</div>
+    </div>
+
+    <!-- Books -->
+    <section class="books">
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/81YOuOGFCJL.jpg" alt="Harry Potter">
+            <h3>Harry Potter</h3>
+            <p>Author: J.K. Rowling | Genre: Fantasy</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/71aFt4+OTOL.jpg" alt="The Alchemist">
+            <h3>The Alchemist</h3>
+            <p>Author: Paulo Coelho | Genre: Fiction</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/91bYsX41DVL.jpg" alt="Atomic Habits">
+            <h3>Atomic Habits</h3>
+            <p>Author: James Clear | Genre: Self-Help</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/81l3rZK4lnL.jpg" alt="Ikigai">
+            <h3>Ikigai</h3>
+            <p>Author: Héctor García | Genre: Self-Help</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/81bsw6fnUiL.jpg" alt="Rich Dad Poor Dad">
+            <h3>Rich Dad Poor Dad</h3>
+            <p>Author: R. Kiyosaki | Genre: Biography</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/71FTb9X6wsL.jpg" alt="The Great Gatsby">
+            <h3>The Great Gatsby</h3>
+            <p>Author: F. Scott Fitzgerald | Genre: Fiction</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/713jIoMO3UL.jpg" alt="Sapiens">
+            <h3>Sapiens</h3>
+            <p>Author: Yuval Noah Harari | Genre: History</p>
+            <button>Add to Cart</button>
+        </div>
+        <div class="book">
+            <img src="https://m.media-amazon.com/images/I/81OthjkJBuL.jpg" alt="The Catcher In The Rye">
+            <h3>The Catcher In The Rye</h3>
+            <p>Author: J.D.Salinger | Genre: Fiction</p>
+            <button>Add to Cart</button>
+        </div>
+    </section>
+
+    <footer>
+        &copy; 2025 Suhani’s Book Loft 🏡 | All Rights Reserved 🌟
+    </footer>
+
+</body>
+</html>
+
